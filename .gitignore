@@ -1,0 +1,79 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Large binary files
+*.pptx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Model checkpoints & data
+*.ckpt
+*.pth
+*.pt
+*.h5
+*.npy
+*.npz
+saved_models/
+checkpoints/
+data/
+datasets/
+
+# Logs
+logs/
+*.log
+wandb/
+runs/
+lightning_logs/
+
+# Temp files
+*.tmp
+*.temp
+*.cache
+.~*
+
+# Office temp files
+~$*.pptx
+~$*.docx
+~$*.xlsx
+
+# Office documents
+*.docx
+*.doc
+*.xlsx
+*.xls
+
+# Claude / Tool configs (user-specific)
+.claude/
+.opencode/
